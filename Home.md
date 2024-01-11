@@ -1,8 +1,8 @@
 SDN 相关技术学习笔记
 
 一、RYU
-● https://ryu.readthedocs.io/en/latest/index.html
-● [Ryu SDN Framework](https://ryu-sdn.org/)
+* https://ryu.readthedocs.io/en/latest/index.html
+* [Ryu SDN Framework](https://ryu-sdn.org/)
 
 二、OpenVswitch
 * [VXLANs — Open vSwitch 3.0.90 documentation](https://docs.openvswitch.org/en/latest/faq/vxlan/)
